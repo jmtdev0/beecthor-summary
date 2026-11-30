@@ -2,21 +2,19 @@
   "schema_version": 1,
   "source": "beecthor-summary",
   "symbol": "BTCUSDC",
-  "video_id": "HNoE2IhNRHY",
-  "video_url": "https://www.youtube.com/watch?v=HNoE2IhNRHY",
-  "generated_at": "2026-11-29T15:45:16Z",
-  "created_at": "2026-11-29T15:45:16Z",
-  "valid_until": "2026-11-30T15:45:16Z",
-  "macro_bias": "bearish",
+  "video_id": "ESIf_jkAlgo",
+  "video_url": "https://www.youtube.com/watch?v=ESIf_jkAlgo",
+  "generated_at": "2026-11-30T12:00:00Z",
+  "created_at": "2026-11-30T12:00:00Z",
+  "valid_until": "2026-12-01T12:00:00Z",
+  "macro_bias": "unknown",
   "preferred_setup": "wait",
-  "confidence": 0.45,
+  "confidence": 0.55,
   "long_zones": [],
   "short_zones": [],
   "invalidation_levels": [],
   "no_trade_conditions": [
-    "No confirmed end to the decline",
-    "Corrective structure and timing remain uncertain",
-    "Price remains range-bound between 58300 and 60000"
+    "Wait for new lows and a confirmed reversal structure; the transcript gives no precise entry or stop."
   ],
-  "notes": "The transcript leans toward additional lows after a possible corrective rise, but the path is unconfirmed and bullish alternatives remain. No actionable entry is confirmed."
+  "notes": "Near-term bias is for another low; the transcript identifies 52000–53000 as a possible support area but gives no deterministic entry, stop, or invalidation."
 }
