@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "source": "beecthor-summary",
+  "symbol": "BTCUSDC",
+  "video_id": "89-PZX6LZWw",
+  "video_url": "https://www.youtube.com/watch?v=89-PZX6LZWw",
+  "generated_at": "2026-12-01T17:45:38Z",
+  "created_at": "2026-12-01T17:45:38Z",
+  "valid_until": "2026-12-02T17:45:38Z",
+  "macro_bias": "bearish",
+  "preferred_setup": "wait",
+  "confidence": 0.45,
+  "long_zones": [],
+  "short_zones": [],
+  "invalidation_levels": [
+    66000
+  ],
+  "no_trade_conditions": [
+    "Wait for a confirmed break with follow-through above 66,000.",
+    "Price remains range-bound and another low sweep is still plausible."
+  ],
+  "notes": "A brief rise toward 61,500–62,000 is possible, but he gives greater weight to another low sweep; no precise entry or stop levels are specified."
+}
