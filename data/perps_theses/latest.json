@@ -2,22 +2,20 @@
   "schema_version": 1,
   "source": "beecthor-summary",
   "symbol": "BTCUSDC",
-  "video_id": "89-PZX6LZWw",
-  "video_url": "https://www.youtube.com/watch?v=89-PZX6LZWw",
-  "generated_at": "2026-12-01T17:45:38Z",
-  "created_at": "2026-12-01T17:45:38Z",
-  "valid_until": "2026-12-02T17:45:38Z",
-  "macro_bias": "bearish",
+  "video_id": "ewU6CuOTbeQ",
+  "video_url": "https://www.youtube.com/watch?v=ewU6CuOTbeQ",
+  "generated_at": "2026-12-02T15:45:43Z",
+  "created_at": "2026-12-02T15:45:43Z",
+  "valid_until": "2026-12-04T15:45:43Z",
+  "macro_bias": "unknown",
   "preferred_setup": "wait",
-  "confidence": 0.45,
+  "confidence": 0.4,
   "long_zones": [],
   "short_zones": [],
-  "invalidation_levels": [
-    66000
-  ],
+  "invalidation_levels": [],
   "no_trade_conditions": [
-    "Wait for a confirmed break with follow-through above 66,000.",
-    "Price remains range-bound and another low sweep is still plausible."
+    "Immediate price compression has not resolved with directional follow-through",
+    "No complete entry, stop, and target plan is stated for a new position"
   ],
-  "notes": "A brief rise toward 61,500–62,000 is possible, but he gives greater weight to another low sweep; no precise entry or stop levels are specified."
+  "notes": "The transcript mentions short entries at 68000-74000 and longs on further downside, but does not define complete risk parameters for a new setup. An existing long remains open with a stop below 57000."
 }
