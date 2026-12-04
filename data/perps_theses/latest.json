@@ -2,23 +2,19 @@
   "schema_version": 1,
   "source": "beecthor-summary",
   "symbol": "BTCUSDC",
-  "video_id": "5WsAL73Fdwg",
-  "video_url": "https://www.youtube.com/watch?v=5WsAL73Fdwg",
-  "generated_at": "2026-12-03T15:48:09Z",
-  "created_at": "2026-12-03T15:48:09Z",
-  "valid_until": "2026-12-04T15:48:09Z",
-  "macro_bias": "bearish",
+  "video_id": "Xa7rkCd_dBs",
+  "video_url": "https://www.youtube.com/watch?v=Xa7rkCd_dBs",
+  "generated_at": "2026-12-04T17:45:39Z",
+  "created_at": "2026-12-04T17:45:39Z",
+  "valid_until": "2026-12-05T17:45:39Z",
+  "macro_bias": "unknown",
   "preferred_setup": "wait",
-  "confidence": 0.59,
+  "confidence": 0.62,
   "long_zones": [],
   "short_zones": [],
-  "invalidation_levels": [
-    58000,
-    59000
-  ],
+  "invalidation_levels": [],
   "no_trade_conditions": [
-    "No confirmed long entry; wait for a final low sweep and rebound confirmation.",
-    "Near-term structure remains ambiguous, with a possible corrective bounce before further downside."
+    "No confirmed bottom signal; further downside remains possible, so wait for a clearer reversal before considering a long."
   ],
-  "notes": "He reports an open short with partial take profit and stop moved to breakeven. He is seeking a later long after a possible final low sweep, but gives no confirmed entry zone."
+  "notes": "Beecthor expects at least one more low and emphasizes downside liquidity, including a notable cluster near 49500. No explicit perps entry, stop, or short trigger is provided."
 }
