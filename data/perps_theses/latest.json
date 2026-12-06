@@ -2,19 +2,19 @@
   "schema_version": 1,
   "source": "beecthor-summary",
   "symbol": "BTCUSDC",
-  "video_id": "Xa7rkCd_dBs",
-  "video_url": "https://www.youtube.com/watch?v=Xa7rkCd_dBs",
-  "generated_at": "2026-12-04T17:45:39Z",
-  "created_at": "2026-12-04T17:45:39Z",
-  "valid_until": "2026-12-05T17:45:39Z",
+  "video_id": "xuA5zLDx88U",
+  "video_url": "https://www.youtube.com/watch?v=xuA5zLDx88U",
+  "generated_at": "2026-12-06T15:55:51Z",
+  "created_at": "2026-12-06T15:55:51Z",
+  "valid_until": "2026-12-07T15:55:51Z",
   "macro_bias": "unknown",
   "preferred_setup": "wait",
-  "confidence": 0.62,
+  "confidence": 0.65,
   "long_zones": [],
   "short_zones": [],
   "invalidation_levels": [],
   "no_trade_conditions": [
-    "No confirmed bottom signal; further downside remains possible, so wait for a clearer reversal before considering a long."
+    "No confirmed reversal; avoid new entries until upward impulse, corrective pullback, strength, and upside structure break are confirmed."
   ],
-  "notes": "Beecthor expects at least one more low and emphasizes downside liquidity, including a notable cluster near 49500. No explicit perps entry, stop, or short trigger is provided."
+  "notes": "Speaker sees possible exhaustion and a significant bounce near the cited support, but warns of bearish continuation; next major support is 29,000–32,000. He says to stay hands-off until confirmation and describes a reduced short protected at breakeven."
 }
