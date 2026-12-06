@@ -2,19 +2,20 @@
   "schema_version": 1,
   "source": "beecthor-summary",
   "symbol": "BTCUSDC",
-  "video_id": "xuA5zLDx88U",
-  "video_url": "https://www.youtube.com/watch?v=xuA5zLDx88U",
-  "generated_at": "2026-12-06T15:55:51Z",
-  "created_at": "2026-12-06T15:55:51Z",
-  "valid_until": "2026-12-07T15:55:51Z",
-  "macro_bias": "unknown",
+  "video_id": "q2BDg15GHHk",
+  "video_url": "https://www.youtube.com/watch?v=q2BDg15GHHk",
+  "generated_at": "2026-12-06T17:01:28Z",
+  "created_at": "2026-12-06T17:01:28Z",
+  "valid_until": "2026-12-07T17:01:28Z",
+  "macro_bias": "neutral",
   "preferred_setup": "wait",
-  "confidence": 0.65,
+  "confidence": 0.55,
   "long_zones": [],
   "short_zones": [],
   "invalidation_levels": [],
   "no_trade_conditions": [
-    "No confirmed reversal; avoid new entries until upward impulse, corrective pullback, strength, and upside structure break are confirmed."
+    "Wait for a clear bullish reversal before considering a long.",
+    "Avoid entries during an unconfirmed lower sweep."
   ],
-  "notes": "Speaker sees possible exhaustion and a significant bounce near the cited support, but warns of bearish continuation; next major support is 29,000–32,000. He says to stay hands-off until confirmation and describes a reduced short protected at breakeven."
+  "notes": "Downside liquidity clusters at 42,300 and 41,800 could still be swept; the analyst sees a likely floor near 40,000 but requires reversal confirmation. Existing short from around 59,000 remains open, with two targets taken and risk at breakeven."
 }
