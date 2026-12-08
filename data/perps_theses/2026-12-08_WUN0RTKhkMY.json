@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "source": "beecthor-summary",
+  "symbol": "BTCUSDC",
+  "video_id": "WUN0RTKhkMY",
+  "video_url": "https://www.youtube.com/watch?v=WUN0RTKhkMY",
+  "generated_at": "2026-12-08T17:49:27Z",
+  "created_at": "2026-12-08T17:49:27Z",
+  "valid_until": "2026-12-09T17:49:27Z",
+  "macro_bias": "unknown",
+  "preferred_setup": "wait",
+  "confidence": 0.48,
+  "long_zones": [],
+  "short_zones": [],
+  "invalidation_levels": [
+    44900
+  ],
+  "no_trade_conditions": [
+    "Wait for price structure to resolve before entering; the transcript gives competing conditional paths and no confirmed entry."
+  ],
+  "notes": "Transcript is truncated after discussion of the three-day liquidation map. It describes a possible pullback toward 45,700–46,000, then a potential advance toward 51,000; broader support is 30,000–32,000."
+}
