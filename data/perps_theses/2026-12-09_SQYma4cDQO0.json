@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "source": "beecthor-summary",
+  "symbol": "BTCUSDC",
+  "video_id": "SQYma4cDQO0",
+  "video_url": "https://www.youtube.com/watch?v=SQYma4cDQO0",
+  "generated_at": "2026-12-09T16:45:42Z",
+  "created_at": "2026-12-09T16:45:42Z",
+  "valid_until": "2026-12-10T16:45:42Z",
+  "macro_bias": "unknown",
+  "preferred_setup": "wait",
+  "confidence": 0.62,
+  "long_zones": [],
+  "short_zones": [],
+  "invalidation_levels": [],
+  "no_trade_conditions": [
+    "No confirmed rejection at resistance.",
+    "Buying volume remains too weak to confirm the recovery."
+  ],
+  "notes": "Expects a near-term pullback after a five-wave rise, then possible continuation higher. No precise entry or stop is provided, so wait."
+}
