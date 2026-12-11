@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "source": "beecthor-summary",
+  "symbol": "BTCUSDC",
+  "video_id": "oR96wU968pg",
+  "video_url": "https://www.youtube.com/watch?v=oR96wU968pg",
+  "generated_at": "2026-12-11T15:52:35Z",
+  "created_at": "2026-12-11T15:52:35Z",
+  "valid_until": "2026-12-12T15:52:35Z",
+  "macro_bias": "unknown",
+  "preferred_setup": "wait",
+  "confidence": 0.58,
+  "long_zones": [],
+  "short_zones": [],
+  "invalidation_levels": [],
+  "no_trade_conditions": [
+    "No precise local entry, reversal trigger, or stop for a new trade is given.",
+    "Wait for the pullback to finish and for a clear upside reversal."
+  ],
+  "notes": "Two existing shorts: partial profits taken, with the remainder at breakeven. The transcript favors a local pullback followed by a rally toward prior resistance; 30,000–32,000 lows are a lower-probability scenario."
+}

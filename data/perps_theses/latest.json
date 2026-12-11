@@ -2,33 +2,20 @@
   "schema_version": 1,
   "source": "beecthor-summary",
   "symbol": "BTCUSDC",
-  "video_id": "lCwAtkh4VGg",
-  "video_url": "https://www.youtube.com/watch?v=lCwAtkh4VGg",
-  "generated_at": "2026-12-10T16:47:05Z",
-  "created_at": "2026-12-10T16:47:05Z",
-  "valid_until": "2026-12-11T16:47:05Z",
+  "video_id": "oR96wU968pg",
+  "video_url": "https://www.youtube.com/watch?v=oR96wU968pg",
+  "generated_at": "2026-12-11T15:52:35Z",
+  "created_at": "2026-12-11T15:52:35Z",
+  "valid_until": "2026-12-12T15:52:35Z",
   "macro_bias": "unknown",
-  "preferred_setup": "long_support",
+  "preferred_setup": "wait",
   "confidence": 0.58,
-  "long_zones": [
-    {
-      "low": 45500.0,
-      "high": 46000.0,
-      "stop_loss": 44000.0,
-      "targets": [
-        49000.0,
-        51000.0
-      ],
-      "label": "Key support zone where Beecthor is interested in swing longs"
-    }
-  ],
+  "long_zones": [],
   "short_zones": [],
-  "invalidation_levels": [
-    44000
-  ],
+  "invalidation_levels": [],
   "no_trade_conditions": [
-    "Do not chase a long before price reaches the stated support zone.",
-    "Avoid a long if price breaks below 44000 without a clear recovery."
+    "No precise local entry, reversal trigger, or stop for a new trade is given.",
+    "Wait for the pullback to finish and for a clear upside reversal."
   ],
-  "notes": "Beecthor expects a possible move toward 45500–46000 and is interested in longs there. He cites 44000 as a lower support area and says broader optimism requires recovery above 59000. The outlook is conditional, not guaranteed."
+  "notes": "Two existing shorts: partial profits taken, with the remainder at breakeven. The transcript favors a local pullback followed by a rally toward prior resistance; 30,000–32,000 lows are a lower-probability scenario."
 }
