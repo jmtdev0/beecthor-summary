@@ -2,20 +2,22 @@
   "schema_version": 1,
   "source": "beecthor-summary",
   "symbol": "BTCUSDC",
-  "video_id": "oR96wU968pg",
-  "video_url": "https://www.youtube.com/watch?v=oR96wU968pg",
-  "generated_at": "2026-12-11T15:52:35Z",
-  "created_at": "2026-12-11T15:52:35Z",
-  "valid_until": "2026-12-12T15:52:35Z",
-  "macro_bias": "unknown",
+  "video_id": "9FszYCFp020",
+  "video_url": "https://www.youtube.com/watch?v=9FszYCFp020",
+  "generated_at": "2026-12-14T16:48:45Z",
+  "created_at": "2026-12-14T16:48:45Z",
+  "valid_until": "2026-12-15T16:48:45Z",
+  "macro_bias": "neutral",
   "preferred_setup": "wait",
   "confidence": 0.58,
   "long_zones": [],
   "short_zones": [],
-  "invalidation_levels": [],
-  "no_trade_conditions": [
-    "No precise local entry, reversal trigger, or stop for a new trade is given.",
-    "Wait for the pullback to finish and for a clear upside reversal."
+  "invalidation_levels": [
+    40000
   ],
-  "notes": "Two existing shorts: partial profits taken, with the remainder at breakeven. The transcript favors a local pullback followed by a rally toward prior resistance; 30,000–32,000 lows are a lower-probability scenario."
+  "no_trade_conditions": [
+    "Wait for a confirmed reversal at support; do not enter solely because price reaches a level.",
+    "Stay flat while the higher-timeframe structure remains ambiguous."
+  ],
+  "notes": "A sweep near 46000 may be followed by a bounce toward 48000-49000. Long interest is near 43000-44000 only after a confirmed reversal. No precise entry or stop is given, so wait."
 }
