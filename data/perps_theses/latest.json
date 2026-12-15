@@ -2,22 +2,20 @@
   "schema_version": 1,
   "source": "beecthor-summary",
   "symbol": "BTCUSDC",
-  "video_id": "9FszYCFp020",
-  "video_url": "https://www.youtube.com/watch?v=9FszYCFp020",
-  "generated_at": "2026-12-14T16:48:45Z",
-  "created_at": "2026-12-14T16:48:45Z",
-  "valid_until": "2026-12-15T16:48:45Z",
-  "macro_bias": "neutral",
+  "video_id": "V5czHQy_QBc",
+  "video_url": "https://www.youtube.com/watch?v=V5czHQy_QBc",
+  "generated_at": "2026-12-15T16:48:45Z",
+  "created_at": "2026-12-15T16:48:45Z",
+  "valid_until": "2026-12-16T16:48:45Z",
+  "macro_bias": "unknown",
   "preferred_setup": "wait",
-  "confidence": 0.58,
+  "confidence": 0.4,
   "long_zones": [],
   "short_zones": [],
-  "invalidation_levels": [
-    40000
-  ],
+  "invalidation_levels": [],
   "no_trade_conditions": [
-    "Wait for a confirmed reversal at support; do not enter solely because price reaches a level.",
-    "Stay flat while the higher-timeframe structure remains ambiguous."
+    "Wait for the correction to resolve and direction to become clearer before taking a new directional setup.",
+    "Avoid excessive leverage and position size."
   ],
-  "notes": "A sweep near 46000 may be followed by a bounce toward 48000-49000. Long interest is near 43000-44000 only after a confirmed reversal. No precise entry or stop is given, so wait."
+  "notes": "The transcript favors possible continuation after the rebound but explicitly says direction is not yet determined. Existing long and partial short positions are mentioned, but no new precise entry, stop, or target is established."
 }
