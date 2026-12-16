@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "source": "beecthor-summary",
+  "symbol": "BTCUSDC",
+  "video_id": "McY98OMG73c",
+  "video_url": "https://www.youtube.com/watch?v=McY98OMG73c",
+  "generated_at": "2026-12-16T16:48:19Z",
+  "created_at": "2026-12-16T16:48:19Z",
+  "valid_until": "2026-12-17T16:48:19Z",
+  "macro_bias": "bearish",
+  "preferred_setup": "wait",
+  "confidence": 0.58,
+  "long_zones": [],
+  "short_zones": [],
+  "invalidation_levels": [
+    46500
+  ],
+  "no_trade_conditions": [
+    "No confirmed bullish structure or reclaim of nearby resistance.",
+    "Avoid fresh shorts while price is near support and downside may be exhausted."
+  ],
+  "notes": "Price remains under bearish pressure near support; the speaker closed his long, has prior shorts, and waits for stronger structure before considering new longs."
+}
