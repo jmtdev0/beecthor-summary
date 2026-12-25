@@ -2,20 +2,21 @@
   "schema_version": 1,
   "source": "beecthor-summary",
   "symbol": "BTCUSDC",
-  "video_id": "TfiOsFkdYlc",
-  "video_url": "https://www.youtube.com/watch?v=TfiOsFkdYlc",
-  "generated_at": "2026-12-24T00:00:00Z",
-  "created_at": "2026-12-24T00:00:00Z",
-  "valid_until": "2026-12-25T00:00:00Z",
+  "video_id": "bcF8EOZyvpo",
+  "video_url": "https://www.youtube.com/watch?v=bcF8EOZyvpo",
+  "generated_at": "2026-12-25T16:45:30Z",
+  "created_at": "2026-12-25T16:45:30Z",
+  "valid_until": "2026-12-26T16:45:30Z",
   "macro_bias": "unknown",
   "preferred_setup": "wait",
-  "confidence": 0.62,
+  "confidence": 0.55,
   "long_zones": [],
   "short_zones": [],
   "invalidation_levels": [],
   "no_trade_conditions": [
-    "No clear fresh trade at the current price; the speaker says he is not looking to trade during the holiday session.",
-    "Wait for overhead liquidity to be cleared and for price confirmation before considering a setup."
+    "No confirmed entry trigger yet",
+    "Wait for price action to confirm a setup",
+    "Holiday session; speaker advises waiting"
   ],
-  "notes": "The previously discussed long is protected at breakeven. The speaker expects a possible move toward 46,000 after clearing remaining liquidity above; 47,600 is a short-term reclaim and continuation reference, with resistance around 52,000–53,000."
+  "notes": "The potential short near 52,000–53,000 is conditional on chart structure; the transcript cuts off before that condition is fully stated."
 }

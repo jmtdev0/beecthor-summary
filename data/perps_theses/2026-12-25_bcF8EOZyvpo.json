@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "source": "beecthor-summary",
+  "symbol": "BTCUSDC",
+  "video_id": "bcF8EOZyvpo",
+  "video_url": "https://www.youtube.com/watch?v=bcF8EOZyvpo",
+  "generated_at": "2026-12-25T16:45:30Z",
+  "created_at": "2026-12-25T16:45:30Z",
+  "valid_until": "2026-12-26T16:45:30Z",
+  "macro_bias": "unknown",
+  "preferred_setup": "wait",
+  "confidence": 0.55,
+  "long_zones": [],
+  "short_zones": [],
+  "invalidation_levels": [],
+  "no_trade_conditions": [
+    "No confirmed entry trigger yet",
+    "Wait for price action to confirm a setup",
+    "Holiday session; speaker advises waiting"
+  ],
+  "notes": "The potential short near 52,000–53,000 is conditional on chart structure; the transcript cuts off before that condition is fully stated."
+}
