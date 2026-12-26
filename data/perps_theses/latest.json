@@ -2,21 +2,22 @@
   "schema_version": 1,
   "source": "beecthor-summary",
   "symbol": "BTCUSDC",
-  "video_id": "bcF8EOZyvpo",
-  "video_url": "https://www.youtube.com/watch?v=bcF8EOZyvpo",
-  "generated_at": "2026-12-25T16:45:30Z",
-  "created_at": "2026-12-25T16:45:30Z",
-  "valid_until": "2026-12-26T16:45:30Z",
+  "video_id": "rIU5mMOEKzw",
+  "video_url": "https://www.youtube.com/watch?v=rIU5mMOEKzw",
+  "generated_at": "2026-12-26T16:45:36Z",
+  "created_at": "2026-12-26T16:45:36Z",
+  "valid_until": "2026-12-27T16:45:36Z",
   "macro_bias": "unknown",
   "preferred_setup": "wait",
-  "confidence": 0.55,
+  "confidence": 0.58,
   "long_zones": [],
   "short_zones": [],
   "invalidation_levels": [],
   "no_trade_conditions": [
-    "No confirmed entry trigger yet",
-    "Wait for price action to confirm a setup",
-    "Holiday session; speaker advises waiting"
+    "No confirmed directional break or reversal is active near the reference price.",
+    "Require a confirmed five-wave rise into resistance before considering a short.",
+    "Require a confirmed reversal near the lows before considering a long.",
+    "The transcript does not provide a precise stop or target for an active setup."
   ],
-  "notes": "The potential short near 52,000–53,000 is conditional on chart structure; the transcript cuts off before that condition is fully stated."
+  "notes": "Directional evidence remains unresolved, with a possible downside move more likely in the near term. No precise entry, stop, and target combination is supported."
 }

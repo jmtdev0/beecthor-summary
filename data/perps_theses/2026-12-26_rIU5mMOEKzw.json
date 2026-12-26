@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "source": "beecthor-summary",
+  "symbol": "BTCUSDC",
+  "video_id": "rIU5mMOEKzw",
+  "video_url": "https://www.youtube.com/watch?v=rIU5mMOEKzw",
+  "generated_at": "2026-12-26T16:45:36Z",
+  "created_at": "2026-12-26T16:45:36Z",
+  "valid_until": "2026-12-27T16:45:36Z",
+  "macro_bias": "unknown",
+  "preferred_setup": "wait",
+  "confidence": 0.58,
+  "long_zones": [],
+  "short_zones": [],
+  "invalidation_levels": [],
+  "no_trade_conditions": [
+    "No confirmed directional break or reversal is active near the reference price.",
+    "Require a confirmed five-wave rise into resistance before considering a short.",
+    "Require a confirmed reversal near the lows before considering a long.",
+    "The transcript does not provide a precise stop or target for an active setup."
+  ],
+  "notes": "Directional evidence remains unresolved, with a possible downside move more likely in the near term. No precise entry, stop, and target combination is supported."
+}
