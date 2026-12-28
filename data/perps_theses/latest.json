@@ -2,22 +2,20 @@
   "schema_version": 1,
   "source": "beecthor-summary",
   "symbol": "BTCUSDC",
-  "video_id": "rIU5mMOEKzw",
-  "video_url": "https://www.youtube.com/watch?v=rIU5mMOEKzw",
-  "generated_at": "2026-12-26T16:45:36Z",
-  "created_at": "2026-12-26T16:45:36Z",
-  "valid_until": "2026-12-27T16:45:36Z",
+  "video_id": "3NyRiDN6eP0",
+  "video_url": "https://www.youtube.com/watch?v=3NyRiDN6eP0",
+  "generated_at": "2026-12-28T15:45:29Z",
+  "created_at": "2026-12-28T15:45:29Z",
+  "valid_until": "2026-12-30T15:45:29Z",
   "macro_bias": "unknown",
   "preferred_setup": "wait",
-  "confidence": 0.58,
+  "confidence": 0.65,
   "long_zones": [],
   "short_zones": [],
   "invalidation_levels": [],
   "no_trade_conditions": [
-    "No confirmed directional break or reversal is active near the reference price.",
-    "Require a confirmed five-wave rise into resistance before considering a short.",
-    "Require a confirmed reversal near the lows before considering a long.",
-    "The transcript does not provide a precise stop or target for an active setup."
+    "No confirmed directional setup or precise fresh entry and stop.",
+    "Price remains compressed and the scenario is unresolved."
   ],
-  "notes": "Directional evidence remains unresolved, with a possible downside move more likely in the near term. No precise entry, stop, and target combination is supported."
+  "notes": "Near-term downside attraction appears stronger, but the speaker treats the move as conditional and gives no precise fresh entry or stop."
 }

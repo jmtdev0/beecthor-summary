@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "source": "beecthor-summary",
+  "symbol": "BTCUSDC",
+  "video_id": "3NyRiDN6eP0",
+  "video_url": "https://www.youtube.com/watch?v=3NyRiDN6eP0",
+  "generated_at": "2026-12-28T15:45:29Z",
+  "created_at": "2026-12-28T15:45:29Z",
+  "valid_until": "2026-12-30T15:45:29Z",
+  "macro_bias": "unknown",
+  "preferred_setup": "wait",
+  "confidence": 0.65,
+  "long_zones": [],
+  "short_zones": [],
+  "invalidation_levels": [],
+  "no_trade_conditions": [
+    "No confirmed directional setup or precise fresh entry and stop.",
+    "Price remains compressed and the scenario is unresolved."
+  ],
+  "notes": "Near-term downside attraction appears stronger, but the speaker treats the move as conditional and gives no precise fresh entry or stop."
+}
