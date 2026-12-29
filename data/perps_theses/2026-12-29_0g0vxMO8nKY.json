@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "source": "beecthor-summary",
+  "symbol": "BTCUSDC",
+  "video_id": "0g0vxMO8nKY",
+  "video_url": "https://www.youtube.com/watch?v=0g0vxMO8nKY",
+  "generated_at": "2026-12-29T15:45:17Z",
+  "created_at": "2026-12-29T15:45:17Z",
+  "valid_until": "2026-12-30T15:45:17Z",
+  "macro_bias": "neutral",
+  "preferred_setup": "wait",
+  "confidence": 0.56,
+  "long_zones": [],
+  "short_zones": [],
+  "invalidation_levels": [],
+  "no_trade_conditions": [
+    "Wait for a confirmed directional move; avoid entries while price remains range-bound.",
+    "The video gives conditional short ideas but no precise stop-loss or target levels."
+  ],
+  "notes": "Near-term downside sweep followed by possible upward rotation; directional structure remains unconfirmed."
+}
