@@ -2,20 +2,23 @@
   "schema_version": 1,
   "source": "beecthor-summary",
   "symbol": "BTCUSDC",
-  "video_id": "AsUNa-gFeQg",
-  "video_url": "https://www.youtube.com/watch?v=AsUNa-gFeQg",
-  "generated_at": "2026-12-30T15:50:32Z",
-  "created_at": "2026-12-30T15:50:32Z",
-  "valid_until": "2026-12-31T15:50:32Z",
-  "macro_bias": "neutral",
+  "video_id": "pHm9EZk1nSc",
+  "video_url": "https://www.youtube.com/watch?v=pHm9EZk1nSc",
+  "generated_at": "2026-12-31T15:45:45Z",
+  "created_at": "2026-12-31T15:45:45Z",
+  "valid_until": "2027-01-01T15:45:45Z",
+  "macro_bias": "unknown",
   "preferred_setup": "wait",
-  "confidence": 0.55,
+  "confidence": 0.62,
   "long_zones": [],
   "short_zones": [],
-  "invalidation_levels": [],
-  "no_trade_conditions": [
-    "No confirmed entry trigger; wait for price reaction before choosing a direction.",
-    "The transcript ends mid-sentence, so its final technical conclusion is unavailable."
+  "invalidation_levels": [
+    53000
   ],
-  "notes": "Near-term upside is considered more likely, but the transcript gives conditional trading ideas without a precise entry zone."
+  "no_trade_conditions": [
+    "No confirmed rejection at resistance",
+    "Choppy price structure",
+    "Wait for price action confirmation"
+  ],
+  "notes": "No confirmed entry. Near-term action may stay corrective with downside risk, but the structure remains unclear."
 }
