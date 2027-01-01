@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "source": "beecthor-summary",
+  "symbol": "BTCUSDC",
+  "video_id": "-2kFMYGkyYg",
+  "video_url": "https://www.youtube.com/watch?v=-2kFMYGkyYg",
+  "generated_at": "2027-01-01T17:45:38Z",
+  "created_at": "2027-01-01T17:45:38Z",
+  "valid_until": "2027-01-02T17:45:38Z",
+  "macro_bias": "bearish",
+  "preferred_setup": "wait",
+  "confidence": 0.62,
+  "long_zones": [],
+  "short_zones": [],
+  "invalidation_levels": [
+    54000
+  ],
+  "no_trade_conditions": [
+    "No fresh entry while price remains in the current channel.",
+    "Reassess if price holds above resistance with increasing volume."
+  ],
+  "notes": "Beecthor increasingly favors a retest of the cycle lows, but the reaction at resistance and flat volume leave direction unconfirmed."
+}
